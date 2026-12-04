@@ -2,9 +2,9 @@
 
 ## El Perceptrón y La arquitectura Perceptron Multicapa
 
-**40 - Las Neuronas biológicas y el Modelo Perceptrón**: [Video 21mins]() <br/> Se introduce el perceptrón como un modelo bioinspirado que emula el comportamiento básico de una neurona biológica y el concepto tradicional de redes neuronales artificales.
+**40 - Las Neuronas biológicas y el Modelo Perceptrón**: [Video 19mins](https://www.youtube.com/watch?v=8RXcDHKlXqw) <br/> Se introduce el perceptrón como un modelo bioinspirado que emula el comportamiento básico de una neurona biológica y el concepto tradicional de redes neuronales artificiales.
 
-**41 - Perceptrones Multicapa**: [Video 21mins]() <br/> Se analiza la arquitectura básica de las redes neuronales artificales, conocida como perceptrón multicapa y se discuten elementos clave como las funciones de activación y la descripción matemática del proceso de propagación hacia adelante en una red neuronal artificial.
+**41 - Perceptrones Multicapa**: [Video 32mins](https://www.youtube.com/watch?v=diF99xIUZ0Y) <br/> Se analiza la arquitectura básica de las redes neuronales artificiales, conocida como perceptrón multicapa, y se discuten elementos clave como las funciones de activación y la descripción matemática del proceso de propagación hacia adelante en una red neuronal artificial.
 
 ## Algoritmo de propagación hacia atrás
 
