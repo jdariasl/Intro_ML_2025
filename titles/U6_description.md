@@ -8,9 +8,9 @@
 
 ## Algoritmo de propagación hacia atrás
 
-**42 - Backpropagation**: [Video 21mins]() <br/> Se explica el proceso de entrenamiento de las redes neuronales artificiales, el concepto de propagación hacia atrás del error y los pasos que es necesario llevar a cabo para completar un época del algoritmo de entrenamiento. Se discute también el problema conocido como desvanecimiento del gradiente y cómo se enfrenta.
+**42 - Backpropagation**: [Video 30mins](https://youtu.be/MHnSF9jvwoM) <br/> Se explica el proceso de entrenamiento de las redes neuronales artificiales, el concepto de la retropropagación del error y los pasos necesarios para completar una época del algoritmo de entrenamiento.
 
-**43 - Esquemas de entrenamiento**: [Video 21mins]() <br/> Se discuten los requerimientos en términos de memoria y cómputo que tiene el algoritmo Backpropagation y se introducen los esquemas de entrenamiento Batch, mini-batch y online, que ayudan a mitigar algunos de las limitaciones encontradas durante el entrenamiento, así como algunos ejemplos prácticos.
+**43 - Esquemas de entrenamiento**: [Video 34mins](https://youtu.be/nVXcgjC0QMk) <br/> Se discuten los requerimientos de memoria y cómputo del algoritmo Backpropagation y se introducen los esquemas de entrenamiento Batch, mini-batch y online, que ayudan a mitigar algunas de las limitaciones encontradas durante el entrenamiento, así como algunos ejemplos prácticos. También se discute el problema del desvanecimiento del gradiente y cómo mitigarlo.
 
 ## Otras arquitecturas de red
 
